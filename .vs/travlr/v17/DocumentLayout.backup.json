@@ -3,16 +3,40 @@
   "WorkspaceRootPath": "C:\\Coding Projects\\travlr\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_server\\controllers\\travel.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_server\\controllers\\travel.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\app.routes.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\data\\trips.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:data\\trips.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\edit-trip\\edit-trip.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_server\\views\\travel.hbs||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_server\\views\\travel.hbs||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\add-trip\\add-trip.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\add-trip\\add-trip.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\trip-card\\trip-card.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\edit-trip\\edit-trip.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_admin\\src\\app\\services\\trip-data.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_admin\\src\\app\\services\\trip-data.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_api\\routes\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -21,10 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Coding Projects\\travlr\\app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:app_api\\controllers\\trips.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,84 +54,149 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "trips.json",
-              "DocumentMoniker": "C:\\Coding Projects\\travlr\\data\\trips.json",
-              "RelativeDocumentMoniker": "data\\trips.json",
-              "ToolTip": "C:\\Coding Projects\\travlr\\data\\trips.json",
-              "RelativeToolTip": "data\\trips.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-06T19:26:25.501Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "travel.js",
-              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_server\\controllers\\travel.js",
-              "RelativeDocumentMoniker": "app_server\\controllers\\travel.js",
-              "ToolTip": "C:\\Coding Projects\\travlr\\app_server\\controllers\\travel.js",
-              "RelativeToolTip": "app_server\\controllers\\travel.js",
-              "ViewState": "AgIAAAAAAAAANDMzMzPrvywAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-06T19:19:57.274Z",
+              "Title": "app.routes.ts",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\app.routes.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\app.routes.ts",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\app.routes.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\app.routes.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-07T03:31:23.428Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "travel.hbs",
-              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_server\\views\\travel.hbs",
-              "RelativeDocumentMoniker": "app_server\\views\\travel.hbs",
-              "ToolTip": "C:\\Coding Projects\\travlr\\app_server\\views\\travel.hbs",
-              "RelativeToolTip": "app_server\\views\\travel.hbs",
-              "ViewState": "AgIAAAAAAAAANDMzMzPrvxYAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-06T19:05:19.265Z",
+              "DocumentIndex": 1,
+              "Title": "edit-trip.component.ts",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.component.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\edit-trip\\edit-trip.component.ts",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.component.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\edit-trip\\edit-trip.component.ts",
+              "ViewState": "AgIAAEYAAABAAAAAAAAWwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-07T03:27:02.603Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "app.js",
-              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app.js",
-              "RelativeDocumentMoniker": "app.js",
-              "ToolTip": "C:\\Coding Projects\\travlr\\app.js",
-              "RelativeToolTip": "app.js",
-              "ViewState": "AgIAAA8AAADAzMzMzMwrwBMAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-06T18:47:45.64Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "index.js",
-              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_api\\routes\\index.js",
-              "RelativeDocumentMoniker": "app_api\\routes\\index.js",
-              "ToolTip": "C:\\Coding Projects\\travlr\\app_api\\routes\\index.js",
-              "RelativeToolTip": "app_api\\routes\\index.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-06T18:46:50.332Z",
+              "Title": "trip-card.component.ts",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.component.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.component.ts",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.component.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.component.ts",
+              "ViewState": "AgIAAAAAAAAANDMzMzPbvxUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-07T03:22:06.784Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "trip-card.component.html",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.component.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\trip-card\\trip-card.component.html",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\trip-card\\trip-card.component.html",
+              "RelativeToolTip": "app_admin\\src\\app\\trip-card\\trip-card.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-07T03:20:16.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "edit-trip.component.html",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.component.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\edit-trip\\edit-trip.component.html",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\edit-trip\\edit-trip.component.html",
+              "RelativeToolTip": "app_admin\\src\\app\\edit-trip\\edit-trip.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-07T03:19:21.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "app.js",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app.js",
+              "RelativeDocumentMoniker": "app.js",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app.js",
+              "RelativeToolTip": "app.js",
+              "ViewState": "AgIAAAkAAABAAAAAAAAhwCQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-07T03:09:08.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "trips.js",
               "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_api\\controllers\\trips.js",
               "RelativeDocumentMoniker": "app_api\\controllers\\trips.js",
               "ToolTip": "C:\\Coding Projects\\travlr\\app_api\\controllers\\trips.js",
               "RelativeToolTip": "app_api\\controllers\\trips.js",
-              "ViewState": "AgIAACAAAABAzczMzAwswDcAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAFAAAAAAcGZmZmbWv1YAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-12-06T18:44:15.173Z",
+              "WhenOpened": "2026-12-07T02:48:41.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_api\\routes\\index.js",
+              "RelativeDocumentMoniker": "app_api\\routes\\index.js",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_api\\routes\\index.js",
+              "RelativeToolTip": "app_api\\routes\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-07T02:44:39.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "add-trip.component.html",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.component.html",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\add-trip\\add-trip.component.html",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.component.html",
+              "RelativeToolTip": "app_admin\\src\\app\\add-trip\\add-trip.component.html",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAiwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-07T02:37:01.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "trip-data.service.ts",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\services\\trip-data.service.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\services\\trip-data.service.ts",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\services\\trip-data.service.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\services\\trip-data.service.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-07T02:32:29.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "add-trip.component.ts",
+              "DocumentMoniker": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.component.ts",
+              "RelativeDocumentMoniker": "app_admin\\src\\app\\add-trip\\add-trip.component.ts",
+              "ToolTip": "C:\\Coding Projects\\travlr\\app_admin\\src\\app\\add-trip\\add-trip.component.ts",
+              "RelativeToolTip": "app_admin\\src\\app\\add-trip\\add-trip.component.ts",
+              "ViewState": "AgIAAAcAAADgmJmZmZkewAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-07T02:31:06.825Z",
               "EditorCaption": ""
             }
           ]
