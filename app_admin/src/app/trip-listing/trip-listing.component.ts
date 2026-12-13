@@ -1,10 +1,9 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { TripCardComponent } from '../trip-card/trip-card.component';
-
+import { AuthenticationService } from '../services/authentication.service';
 import { TripDataService } from '../services/trip-data.service';
 import { Trip } from '../models/trip';
-
 import { Router } from '@angular/router';
 
 @Component({
@@ -15,18 +14,21 @@ import { Router } from '@angular/router';
   styleUrl: './trip-listing.component.css',
   providers: [TripDataService]
 })
-
 export class TripListingComponent implements OnInit {
 
   trips!: Trip[];
   message: string = '';
 
-  constructor(private tripDataService: TripDataService, private router: Router) {
+  constructor(
+    private tripDataService: TripDataService,
+    private authenticationService: AuthenticationService,
+    private router: Router
+  ) {
     console.log('trip-listing constructor');
   }
 
   public addTrip(): void {
-    this.router.navigate(['add-trip'])
+    this.router.navigate(['add-trip']);
   }
 
   private getStuff(): void {
@@ -34,22 +36,27 @@ export class TripListingComponent implements OnInit {
       .subscribe({
         next: (value: any) => {
           this.trips = value;
+
           if (value.length > 0) {
             this.message = 'There are ' + value.length + ' trips available.';
+          } else {
+            this.message = 'There were no trips retrieved from the database';
           }
-          else {
-            this.message = 'There were no trips retreived from the database';
-          }
+
           console.log(this.message);
         },
         error: (error: any) => {
           console.log('Error: ' + error);
         }
-      })
+      });
   }
 
   ngOnInit(): void {
     console.log('ngOnInit');
     this.getStuff();
+  }
+
+  public isLoggedIn(): boolean {
+    return this.authenticationService.isLoggedIn();
   }
 }
